@@ -1,0 +1,6 @@
+.env
+meili_data_v1.12/*
+data-node/*
+images/*
+logs/*
+uploads/*
